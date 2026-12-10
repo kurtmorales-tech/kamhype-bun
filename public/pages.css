@@ -41,6 +41,14 @@ body:has(.chapter-hero--story) .mobile-menu nav a:last-child,body:has(.chapter-h
 .home-invite h2{font:400 clamp(3rem,7vw,7.5rem)/1.03 var(--body);letter-spacing:-.04em;text-transform:none;margin:0}
 .home-invite h2 em{font-style:normal;color:var(--ink)}
 .home-invite .button{flex:none;margin-bottom:.25rem}
+.home-story{background:var(--paper);color:var(--ink);padding:clamp(5rem,9vw,10rem) 0}
+.home-story-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.65fr);gap:clamp(2rem,7vw,8rem);align-items:start}
+.home-story h2{font:400 clamp(3.3rem,7.5vw,8rem)/1.02 var(--body);letter-spacing:-.04em;text-transform:none;margin:0}
+.home-story h2 em{font-style:normal;color:var(--ink)}
+.home-story-copy{max-width:28rem}
+.home-story-quote{margin:0 0 2rem;padding-left:1.25rem;border-left:2px solid var(--ink);font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.5}
+.home-story-copy>p{color:#35413b;font-size:clamp(1.06rem,1.5vw,1.3rem);line-height:1.6;margin:0 0 1.25rem}
+.home-story :focus-visible{outline-color:var(--ink)}
 .home-route :focus-visible,.home-invite :focus-visible{outline-color:var(--ink)}
 
 /* Chapter openings retain common semantic markup but establish different visual tempos. */
@@ -217,8 +225,8 @@ body:has(.chapter-hero--story) .chapter-pager :focus-visible,body:has(.chapter-h
   .chapter-hero-media{height:clamp(340px,58vw,510px);margin:0 0 2rem}
   .chapter-hero-graphic{height:270px;margin:0 0 2rem}
   .chapter-hero-graphic span{font-size:17rem}
-  .home-route-layout,.origin-layout,.curiosity-layout,.now-info{grid-template-columns:minmax(0,1fr)}
-  .home-route-aside,.origin-narrative{max-width:43rem}
+  .home-route-layout,.home-story-layout,.origin-layout,.curiosity-layout,.now-info{grid-template-columns:minmax(0,1fr)}
+  .home-route-aside,.home-story-copy,.origin-narrative{max-width:43rem}
   .origin-layout{gap:2rem}
   .work-head,.play-heading,.now-head,.latest-head{display:block}
   .work-head p,.play-heading p,.now-head p,.latest-head p{max-width:40rem;margin-top:2rem}
@@ -235,8 +243,8 @@ body:has(.chapter-hero--story) .chapter-pager :focus-visible,body:has(.chapter-h
   .chapter-hero-graphic span{font-size:13rem}
   .chapter-hero-bottom{font-size:.6rem}
   .home-index{padding:3.5rem 0 5rem}
-  .home-route,.home-invite{padding:5rem 0}
-  .home-route h2,.home-invite h2{font-size:clamp(3rem,12vw,5rem)}
+  .home-route,.home-story,.home-invite{padding:5rem 0}
+  .home-route h2,.home-story h2,.home-invite h2{font-size:clamp(3rem,12vw,5rem)}
   .home-route-line{font-size:.6rem;gap:.5rem}
   .origin,.work,.play,.now,.latest{padding:4rem 0 5rem}
   .latest-row{grid-template-columns:2rem minmax(0,1fr);gap:.7rem;padding:1.6rem 0}
